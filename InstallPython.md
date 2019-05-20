@@ -3,7 +3,8 @@
 * ''Downloading and installing Python''###
 * Windows####
 * checking python version ###
-* using pip: install new packages; list out packages that are installed; 
+* using pip: install new packages; list installed packages ; 
+* `pip list --outdated;pip list --outdated --not-required`
 * pycharm: using env; intergarting w/ Git 
 * jupyter notebook
 * Python datatypes,
