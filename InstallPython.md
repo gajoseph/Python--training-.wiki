@@ -1,11 +1,11 @@
 
 
-###''Downloading and installing Python''###
-####Windows####
-###checking python version ###
-### using pip ###
-###pycharm ###
-### jupyter notebook ###
+* ''Downloading and installing Python''###
+* Windows####
+* checking python version ###
+* using pip ###
+* pycharm ###
+* jupyter notebook ###
 * Python datatypes,
 * looping; for;while;
 * if Else; 
