@@ -5,9 +5,10 @@
 * checking python version ###
 * using pip: install new packages; list installed packages ; 
     * `pip list --outdated;pip list --outdated --not-required`
+    * pip uninstall; show
 * pycharm: using env; intergarting w/ Git 
 * jupyter notebook
-* Python datatypes,
+* Python datatypes: 
 * looping; for;while;
 * if Else; 
 * function
@@ -18,5 +19,5 @@
 * Some graph display 
 * Classes and module and methods; inheritance 
 ** private/ public
-* Multithreading
+* Multithreading: start a thread; stoppping; merge the worker thread
 * socket programming: web api call to kick of a qlik api
